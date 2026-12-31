@@ -10,7 +10,7 @@ GitHub allows 60 requests an hour without a token, shared by everyone on TRMNL's
 <!-- PLUGIN_STATS_START -->
 ## 🚀 TRMNL Plugin(s)
 
-*Last updated: 2026-12-30 13:56:52 UTC*
+*Last updated: 2026-12-31 14:11:46 UTC*
 
 
 ## <img src="assets/plugin-images/176802_icon.png" alt="GitHub Releases icon" width="32"/> [GitHub Releases](https://usetrmnl.com/recipes/176802)
@@ -24,7 +24,7 @@ Display the latest GitHub releases from your monitored repositories with powerfu
 
 | Metric | Value |
 |--------|-------|
-| Installs | 15 |
+| Installs | 16 |
 | Forks | 0 |
 
 ---
